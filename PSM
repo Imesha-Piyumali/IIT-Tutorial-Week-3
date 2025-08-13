@@ -1,0 +1,4 @@
+Step 1 — 
+Understand & Define the Problem (Analyse)
+Goal (plain English):
+Sound the seatbelt alarm (active-LOW) when the car is started (IGN=1) and any occupied front seat (driver and/or passenger) has its seatbelt unfastened.
